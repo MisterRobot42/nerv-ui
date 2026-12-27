@@ -1,0 +1,29 @@
+{
+  "exclude": [
+    ".codex/",
+    ".github/",
+    "tools/codegraph/",
+    ".env*",
+    "*.key",
+    "*.pem",
+    "*.sqlite*",
+    "*.db",
+    "**/.venv/",
+    "**/__pycache__/",
+    ".next/",
+    "dist/",
+    "out/",
+    "coverage/",
+    "public/",
+    "/docs/",
+    "tailwind.preset.js",
+    "skills/",
+    ".agents/",
+    ".claude/"
+  ],
+  "deprioritize": [
+    "**/__tests__/",
+    "src/components/docs/",
+    "src/app/docs/"
+  ]
+}

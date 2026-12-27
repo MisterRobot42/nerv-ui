@@ -52,3 +52,9 @@ next-env.d.ts
 # local visual audit artifacts
 /apollo-*.png
 /docs-*.png
+
+# Local CodeGraph and Codex files
+/.codegraph/
+/.codegraph-*/
+/.codex/config.toml
+/tools/codegraph/node_modules/
